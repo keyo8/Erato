@@ -1,0 +1,19 @@
+# Érato — primera versión local
+
+## Cómo abrirla
+1. Descargá y descomprimí `erato.zip`.
+2. Abrí la carpeta `erato`.
+3. Hacé doble clic en `index.html` (se abre en tu navegador).
+4. Elegí archivos de audio desde el panel “Compartí tu música”.
+5. Seleccioná una canción en la lista para reproducirla.
+6. Entrá en “Carpetas” para crear carpetas y organizar canciones. Desde la Biblioteca también podés usar “＋ Carpeta” en cada canción.
+
+No requiere instalar programas ni conexión a Internet.
+
+## Alcance de esta demo
+Esta es una demo local. Las cuentas se guardan en el navegador y la música, las carpetas y su organización se conservan en el almacenamiento local del navegador (IndexedDB), asociadas a cada usuario. Al cerrar sesión, la interfaz vuelve a su estado inicial; al volver a iniciar sesión con la misma cuenta en el mismo navegador y dispositivo, se recupera la biblioteca. Los archivos no se suben a un servidor ni se sincronizan entre dispositivos. Si borrás los datos del navegador, cambiás de navegador o dispositivo, o el navegador elimina su almacenamiento, podés perder esta biblioteca. Para almacenamiento en la nube y cuentas seguras entre dispositivos hace falta un backend.
+
+Usá únicamente música propia, de dominio público o con autorización/licencia para compartirla.
+
+
+Orden de canciones en carpetas: dentro de una carpeta podés arrastrar una canción para cambiar su posición o usar las flechas ↑ y ↓. El orden se guarda con la biblioteca y se usa al reproducir canciones desde esa carpeta.
