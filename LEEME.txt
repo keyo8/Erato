@@ -1,0 +1,24 @@
+# Érato — vista previa del sistema de cuentas
+
+## Cómo abrirla
+1. Descomprimí el ZIP.
+2. Abrí la carpeta `erato`.
+3. Abrí `index.html` en un navegador.
+
+## Qué incluye esta versión de vista previa
+- Conserva el reproductor, la biblioteca musical, las carpetas y sus funciones existentes.
+- Agrega el campo de correo electrónico al registro.
+- El código de recuperación ahora es de exactamente 8 cifras.
+- Agrega una opción separada para recuperar el código con nombre de usuario y correo.
+- La recuperación de contraseña solicita nombre de usuario, código de 8 cifras y correo.
+- La contraseña puede probarse localmente en esta demo después de comprobar esos datos.
+
+## Importante: todavía no está conectada a Supabase
+Esta versión sirve para revisar la interfaz y el flujo. Los correos NO se envían todavía. La recuperación del código tampoco revela el código en esta demo. El envío del código original por correo y la verificación por correo antes de cambiar la contraseña se implementarán al conectar Supabase con una función de servidor segura y el proveedor de correo correspondiente.
+
+Las cuentas de esta vista previa se guardan localmente en el navegador y no se sincronizan entre dispositivos. No uses una contraseña real ni datos sensibles en esta demo.
+
+## Almacenamiento musical
+La música y las carpetas siguen guardándose localmente en IndexedDB, igual que en la versión anterior. No se borran ni se migran automáticamente a Supabase.
+
+Usá únicamente música propia, de dominio público o con autorización/licencia para compartirla.
